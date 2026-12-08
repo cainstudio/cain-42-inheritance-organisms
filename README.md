@@ -22,18 +22,17 @@ v/bin/python verify_all.py               # quick: integrity checks; a skipped ve
 
 For each bundle, `verify_all.py` checks the OMEGA seal's Ed25519 signature, recomputes the Merkle root inside that seal, hashes every file, compares all names and bytes with a signed content ledger, and runs the bundle's own verifier on a clean copy. Exit code 0 means every bundle passed; 1 means a check failed; 2 means something was not checked.
 
-**Our own full run: 85 of 89 PASS, 0 FAIL, 2 PARTIAL, 2 UNSUPPORTED, 0 BLOCKED** (`REFERENCE_RESULTS.json`).
+**Our own full run: 86 of 89 PASS, 0 FAIL, 0 PARTIAL, 2 UNSUPPORTED, 1 BLOCKED** (`REFERENCE_RESULTS.json`).
 
 | Not a PASS | State | Why |
 |---|---|---|
 | `cmp-composition-2026-11-29` | UNSUPPORTED | verifier_imports_withheld_code:cain |
-| `leve9-research-system-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
-| `levx-powered-level-e-2026-12-01` | PARTIAL | weak_root_covers_first_file_only |
+| `e464-evg-bounded-memory-2026-11-28` | BLOCKED | timeout_600s |
 | `meta-meta-recursive-improvement-2026-11-29` | UNSUPPORTED | verifier_imports_withheld_code:cain |
 
 PASS means the published records are intact and internally consistent. It does not re-run the experiments and is not a third-party review: the seals, ledger, verifiers and this script all come from CAIN-42.
 
-**Correction, 2026-12-07:** kit 1 counted skipped verifiers as passes, did not check seal signatures and did not fail on a root mismatch. Kit 2.0.0 fixes this. The earlier results are superseded.
+**Correction, 2026-12-07:** kit 1 counted skipped verifiers as passes, did not check seal signatures and did not fail on a root mismatch. Kit 2 fixes this. The earlier results are superseded.
 
 | Bundle | OMEGA seal | Sealed |
 |---|---|---|
@@ -42,8 +41,8 @@ PASS means the published records are intact and internally consistent. It does n
 | [`level-e-omega-recursive-research-2026-12-01`](bundles/level-e-omega-recursive-research-2026-12-01/) | OMEGA-000001564 | 2026-12-01 |
 | [`level-e-reviewer-packet-2026-12-01`](bundles/level-e-reviewer-packet-2026-12-01/) | OMEGA-000001563 | 2026-12-01 |
 | [`level-e-supreme-6g-12lin-2026-12-01`](bundles/level-e-supreme-6g-12lin-2026-12-01/) | OMEGA-000001550 | 2026-12-01 |
-| [`levx-powered-level-e-2026-12-01`](bundles/levx-powered-level-e-2026-12-01/) | OMEGA-000001538 | 2026-12-01 |
-| [`leve9-research-system-2026-12-01`](bundles/leve9-research-system-2026-12-01/) | OMEGA-000001525 | 2026-12-01 |
+| [`levx-powered-level-e-2026-12-01`](bundles/levx-powered-level-e-2026-12-01/) | OMEGA-000002091 (replaces 1538) | 2026-12-08 |
+| [`leve9-research-system-2026-12-01`](bundles/leve9-research-system-2026-12-01/) | OMEGA-000002090 (replaces 1525) | 2026-12-08 |
 | [`ascent-1-discovery-process-2026-12-01`](bundles/ascent-1-discovery-process-2026-12-01/) | OMEGA-000001524 | 2026-12-01 |
 | [`e246y-level-e-selector-2026-12-01`](bundles/e246y-level-e-selector-2026-12-01/) | OMEGA-000001523 | 2026-12-01 |
 | [`e246x-meta-method-transfer-2026-12-01`](bundles/e246x-meta-method-transfer-2026-12-01/) | OMEGA-000001522 | 2026-12-01 |

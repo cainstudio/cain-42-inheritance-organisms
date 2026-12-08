@@ -1,10 +1,10 @@
 {
  "schema": "cain42.omega_seal.v1",
  "name": "OMEGA SEAL",
- "seal_id": "608c2c30be48410ab2144d96ad226c83",
- "decision_id": "fd_87fccaa6780b4bd6bda2ce88",
- "seal_number": 1525,
- "seal_label": "OMEGA-000001525",
+ "seal_id": "70a998298f474ee9be51a69c2e745a95",
+ "decision_id": "fd_4ad7a6518f8442d2bd542d44",
+ "seal_number": 2090,
+ "seal_label": "OMEGA-000002090",
  "tenant": "cain42-publications",
  "verdict": "ALLOWED",
  "blocked": false,
@@ -34,18 +34,18 @@
  ],
  "action": {
   "service": "evidence.publish",
-  "path": "publish/evidence/leve9-research-system-2026-12-01/43986fb734cf718a225f8b1c5086ba00e37635e355cfe87aff6171a9212c2fbf",
+  "path": "publish/evidence/leve9-research-system-2026-12-01/manifest-sha256:7a7d050768472c1345a284723d3a1886f787aba1113e8d887a2b9ebb4f5b1021",
   "agent_id": "cain42-publisher",
   "principal_id": "cain42-publisher"
  },
- "record_digest": "da377f6cfc800c6cd09e491906b0bd27fcc8c0a7f62ec46d8330bd0cb7623f9d",
+ "record_digest": "33f9136275b3109ee3c878d6a170239258377b6ea6f90d0c4f0099a5bb4b24bf",
  "record_key_id": "8fcdf85b4a675f0e",
  "consensus": null,
- "issued_at": "2026-12-01T11:03:12Z",
- "expires_at": "2026-12-01T11:03:42Z",
+ "issued_at": "2026-12-08T05:13:31Z",
+ "expires_at": "2026-12-08T05:14:01Z",
  "single_use": true,
  "key_id": "8fcdf85b4a675f0e",
  "algorithm": "ed25519",
  "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
- "signature_b64": "J1IPjlfqmcG3aJAoSK6H1h7ZBk1XegbPxnnZ7UOKpP8c3LPTieTualWW6CssSfGJDiPRGISVJp1a0RHBvQ+qBQ=="
+ "signature_b64": "//kURex/EkbT33Vshmn55XTp483WOoCRQbn2Yr3eDu9+UBhA5EKjF5wn4GkIQJe399lpDjZDg6vu7J2WWk70AQ=="
 }
